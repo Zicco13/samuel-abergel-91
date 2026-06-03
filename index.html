@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trouvez votre bien en Essonne — Samuel Abergel BSK Immobilier</title>
+<meta name="description" content="Vous cherchez une maison, appartement ou terrain en Essonne (91) ? Samuel Abergel, mandataire BSK Immobilier, vous aide à trouver le bien idéal.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f4f6f9; color: #1a1a2e; }
+  header { background: #1a1a2e; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { color: white; font-size: 1.3rem; font-weight: 700; }
+  .logo span { color: #1B75BC; }
+  .tel-header { color: #B0C4DE; font-size: 0.9rem; }
+  .hero { background: linear-gradient(135deg, #1a1a2e 0%, #1B75BC 100%); color: white; padding: 4rem 2rem; text-align: center; }
+  .hero h1 { font-size: 2.2rem; margin-bottom: 1rem; line-height: 1.2; }
+  .hero p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+  .badge { display: inline-block; background: rgba(255,255,255,0.15); padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .form-card { max-width: 640px; margin: -2rem auto 3rem; background: white; border-radius: 16px; padding: 2.5rem; box-shadow: 0 8px 40px rgba(0,0,0,0.12); position: relative; z-index: 10; }
+  .form-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 1.5rem; color: #1a1a2e; }
+  .form-group { margin-bottom: 1.2rem; }
+  label { display: block; font-size: 0.85rem; font-weight: 600; color: #555; margin-bottom: 0.4rem; }
+  input, select, textarea { width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #e0e4ea; border-radius: 8px; font-size: 0.95rem; transition: border 0.2s; font-family: inherit; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: #1B75BC; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .btn { width: 100%; background: #1B75BC; color: white; border: none; padding: 1rem; border-radius: 8px; font-size: 1rem; font-weight: 700; cursor: pointer; margin-top: 0.5rem; transition: background 0.2s; }
+  .btn:hover { background: #155fa0; }
+  .btn:disabled { background: #aaa; cursor: not-allowed; }
+  .mentions { font-size: 0.75rem; color: #999; margin-top: 0.8rem; text-align: center; }
+  .success { display: none; text-align: center; padding: 2rem; }
+  .success .check { font-size: 3rem; margin-bottom: 1rem; }
+  .success h3 { color: #27AE60; margin-bottom: 0.5rem; }
+  .avantages { max-width: 900px; margin: 0 auto 3rem; padding: 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+  .avantage-card { background: white; border-radius: 12px; padding: 1.5rem; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .avantage-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+  .avantage-card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+  .avantage-card p { font-size: 0.85rem; color: #666; line-height: 1.5; }
+  .samuel { max-width: 640px; margin: 0 auto 3rem; background: white; border-radius: 12px; padding: 1.5rem 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.06); display: flex; align-items: center; gap: 1.5rem; }
+  .samuel img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #1B75BC; }
+  .samuel-info h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+  .samuel-info p { font-size: 0.85rem; color: #666; margin-bottom: 0.3rem; }
+  .samuel-info a { color: #1B75BC; text-decoration: none; font-weight: 600; }
+  footer { background: #1a1a2e; color: #B0C4DE; text-align: center; padding: 1.5rem; font-size: 0.85rem; }
+  @media (max-width: 600px) { .hero h1 { font-size: 1.6rem; } .row { grid-template-columns: 1fr; } .form-card { margin: -1rem 1rem 2rem; padding: 1.5rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">bsk<span>immobilier</span></div>
+  <div class="tel-header">📞 06 89 69 44 47</div>
+</header>
+
+<div class="hero">
+  <div class="badge">🏠 194 communes couvertes en Essonne (91)</div>
+  <h1>Trouvez votre bien idéal<br>en Essonne</h1>
+  <p>Décrivez votre projet en 2 minutes. Je vous contacte sous 24h avec des biens correspondant exactement à vos critères.</p>
+</div>
+
+<div class="form-card">
+  <div class="form-title">📋 Votre projet immobilier</div>
+  <div id="form-content">
+    <div class="form-group">
+      <label>Votre nom *</label>
+      <input type="text" id="nom" placeholder="Prénom Nom" required>
+    </div>
+    <div class="row">
+      <div class="form-group">
+        <label>Téléphone *</label>
+        <input type="tel" id="telephone" placeholder="06 XX XX XX XX" required>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="votre@email.fr">
+      </div>
+    </div>
+    <div class="row">
+      <div class="form-group">
+        <label>Type de bien recherché *</label>
+        <select id="type_recherche" required>
+          <option value="">Sélectionner...</option>
+          <option value="Maison">Maison</option>
+          <option value="Appartement">Appartement</option>
+          <option value="Terrain">Terrain constructible</option>
+          <option value="Maison ou Appartement">Maison ou Appartement</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Surface minimum (m²)</label>
+        <input type="number" id="surface_min" placeholder="ex: 80">
+      </div>
+    </div>
+    <div class="row">
+      <div class="form-group">
+        <label>Budget minimum (€)</label>
+        <input type="number" id="budget_min" placeholder="ex: 150000">
+      </div>
+      <div class="form-group">
+        <label>Budget maximum (€) *</label>
+        <input type="number" id="budget_max" placeholder="ex: 300000" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Zones souhaitées</label>
+      <select id="zones" multiple style="height:90px" size="4">
+        <option value="A">Zone A — Urbain (Évry, Corbeil, Massy...)</option>
+        <option value="B">Zone B — Moyen (Mennecy, Étampes, Arpajon...)</option>
+        <option value="C">Zone C — Bourgs (La Ferté-Alais, Milly, Ormoy...)</option>
+        <option value="D">Zone D — Campagne (grand calme, prix attractifs)</option>
+      </select>
+      <div style="font-size:0.75rem;color:#999;margin-top:4px">Ctrl+clic pour sélectionner plusieurs zones</div>
+    </div>
+    <div class="form-group">
+      <label>Financement</label>
+      <select id="financement">
+        <option value="Inconnu">Non précisé</option>
+        <option value="En cours">En cours d'obtention</option>
+        <option value="Validé">Validé par la banque</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Critères importants / précisions</label>
+      <textarea id="criteres" rows="3" placeholder="Ex: jardin obligatoire, proche école, calme, garage..."></textarea>
+    </div>
+    <button class="btn" onclick="envoyerFormulaire()" id="btn-submit">
+      Envoyer ma recherche →
+    </button>
+    <div class="mentions">En soumettant ce formulaire, vous acceptez d'être contacté par Samuel Abergel dans le cadre de votre recherche immobilière. Aucune donnée n'est transmise à des tiers.</div>
+  </div>
+
+  <div class="success" id="success-msg">
+    <div class="check">✅</div>
+    <h3>Demande envoyée !</h3>
+    <p>Samuel vous contacte sous 24h avec des biens correspondant à votre projet.</p>
+    <p style="margin-top:0.5rem;color:#666;font-size:0.9rem">📞 Pour une réponse immédiate : <strong>06 89 69 44 47</strong></p>
+  </div>
+</div>
+
+<div class="avantages">
+  <div class="avantage-card">
+    <div class="avantage-icon">🔍</div>
+    <h3>194 communes couvertes</h3>
+    <p>Tout le département de l'Essonne, des villes aux villages les plus reculés.</p>
+  </div>
+  <div class="avantage-card">
+    <div class="avantage-icon">⚡</div>
+    <h3>Réactivité maximale</h3>
+    <p>Je surveille les nouvelles annonces en temps réel et vous alerte avant tout le monde.</p>
+  </div>
+  <div class="avantage-card">
+    <div class="avantage-icon">💰</div>
+    <h3>Estimation gratuite</h3>
+    <p>Estimation offerte de votre bien actuel si vous vendez pour acheter.</p>
+  </div>
+</div>
+
+<div class="samuel">
+  <img src="photo_samuel.png" alt="Samuel Abergel" onerror="this.style.display='none'">
+  <div class="samuel-info">
+    <h3>Samuel Abergel</h3>
+    <p>Mandataire BSK Immobilier — Essonne (91)</p>
+    <p>📞 <a href="tel:0689694447">06 89 69 44 47</a></p>
+    <p>🌐 <a href="https://bskimmobilier.com/samuel-abergel-2112" target="_blank">bskimmobilier.com/samuel-abergel-2112</a></p>
+  </div>
+</div>
+
+<footer>
+  Samuel Abergel — Mandataire BSK Immobilier | RSAC 53218873700011 EVRY<br>
+  nat91540@gmail.com | 06 89 69 44 47 | Ormoy (91540)
+</footer>
+
+<script>
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwwjy7gJPtyu58yAyjcBkWe5rohKpXMgdanqviKQ1QSzPnsqdBqjbGzYuH1l-bfpjtv9g/exec";
+
+async function envoyerFormulaire() {
+  const nom = document.getElementById("nom").value.trim();
+  const telephone = document.getElementById("telephone").value.trim();
+  const type_recherche = document.getElementById("type_recherche").value;
+  const budget_max = document.getElementById("budget_max").value;
+
+  if (!nom || !telephone || !type_recherche || !budget_max) {
+    alert("Merci de remplir les champs obligatoires (*)");
+    return;
+  }
+
+  const btn = document.getElementById("btn-submit");
+  btn.disabled = true;
+  btn.textContent = "Envoi en cours...";
+
+  const zonesSelect = document.getElementById("zones");
+  const zones = Array.from(zonesSelect.selectedOptions).map(o => o.value).join(",") || "A,B,C,D";
+
+  const params = new URLSearchParams({
+    nom: nom,
+    telephone: telephone,
+    email: document.getElementById("email").value.trim(),
+    type_recherche: type_recherche,
+    surface_min: document.getElementById("surface_min").value || "",
+    budget_min: document.getElementById("budget_min").value || "",
+    budget_max: budget_max,
+    zones: zones,
+    financement: document.getElementById("financement").value,
+    criteres: document.getElementById("criteres").value.trim(),
+    date: new Date().toLocaleDateString("fr-FR"),
+  });
+
+  try {
+    await fetch(APPS_SCRIPT_URL + "?" + params.toString(), {
+      method: "GET",
+      mode: "no-cors",
+    });
+    document.getElementById("form-content").style.display = "none";
+    document.getElementById("success-msg").style.display = "block";
+  } catch(e) {
+    btn.disabled = false;
+    btn.textContent = "Envoyer ma recherche →";
+    alert("Erreur. Appelez le 06 89 69 44 47");
+  }
+}
+</script>
+</body>
+</html>
